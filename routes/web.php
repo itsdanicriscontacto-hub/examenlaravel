@@ -17,3 +17,4 @@ Route::get('/', function () {
     return redirect()->route('pasajeros.index');
     });
  Route::resource('pasajeros', App\Http\Controllers\PasajeroController::class);
+  Route::resource('dinosaurios', App\Http\Controllers\DinosaurioController::class);
